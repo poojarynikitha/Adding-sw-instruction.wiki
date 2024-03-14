@@ -17,3 +17,5 @@ Welcome to the Adding-sw-instruction wiki!
 *  The controller is responsible for controlling the multiplexers to ensure the correct data paths are selected based on the instruction being executed.
 * Data from the register file needs to be connected to the data input of the memory component, typically for store operations. This data comes from the register specified by the instruction's third field (rt), and it's already available for connection.
 * Once all connections are properly made and controlled by the controller, the datapath ensures that the correct operations are performed based on the instruction being executed.
+
+### DATAPATH+CONTROL
