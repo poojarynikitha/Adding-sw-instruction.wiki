@@ -19,3 +19,5 @@ Welcome to the Adding-sw-instruction wiki!
 * Once all connections are properly made and controlled by the controller, the datapath ensures that the correct operations are performed based on the instruction being executed.
 
 ### DATAPATH+CONTROL
+<img width="700" alt="300" src="https://github.com/poojarynikitha/Adding-sw-instruction/assets/126642704/2509ca35-b63d-4eae-b4a3-da4d378b3dc5">
+
