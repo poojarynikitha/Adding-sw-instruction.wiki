@@ -10,3 +10,5 @@ Welcome to the Adding-sw-instruction wiki!
 * **DM**-DATA MEMORY(Single Port)
 * **ALU**-Arithmetic Logic Unit(for load and store instruction)
 * **SX**-Sign Extension
+* The **ALU** receives inputs from various sources, including the register file and immediate values from instructions.
+* For address calculation, a multiplexer is used to select between the register file output (for R-class instructions) and the sign-extended immediate value from the instruction (for load/store instructions).
