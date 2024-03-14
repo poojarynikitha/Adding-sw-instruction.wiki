@@ -9,3 +9,4 @@ Welcome to the Adding-sw-instruction wiki!
 * **INS**-INSTRUCTION MEMORY(Single Port)
 * **DM**-DATA MEMORY(Single Port)
 * **ALU**-Arithmetic Logic Unit(for load and store instruction)
+* **SX**-Sign Extension
