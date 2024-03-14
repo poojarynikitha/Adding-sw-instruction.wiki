@@ -2,7 +2,8 @@ Welcome to the Adding-sw-instruction wiki!
 
 ### Adding "sw" instruction
 
-<img width="700" alt="300" src="https://github.com/poojarynikitha/Adding-sw-instruction/assets/126642704/4de7ca01-c6b1-4d99-bba5-57b20cb95aac">
+
+<img width="700" alt="300" src="https://github.com/poojarynikitha/Adding-sw-instruction/assets/126642704/18c03f01-3b2c-426f-b919-d2927a085294">
 
 
 * **IM**-INSTRUCTION MEMORY(Single Port)
